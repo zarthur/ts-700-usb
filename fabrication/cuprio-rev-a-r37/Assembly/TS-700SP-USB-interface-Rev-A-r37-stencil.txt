@@ -1,0 +1,24 @@
+TS-700SP USB interface — Rev A r37 - Stencil specification
+Made with Cuprio on 2026-12-27. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Thickness   0.10 mm (0.10 mm: the finest pitch is 0.3 mm, which a thicker foil won't release cleanly)
+Type        laser cut stainless steel, framed or frameless
+
+Top stencil (F_Paste)
+  Apertures         434, 374.74 mm² of paste
+  Narrowest         0.2 mm (D1 pad 1)
+  Finest pitch      0.3 mm (J1)
+  Poor release at 0.10 mm (area ratio under 0.66):
+    D1: 3 apertures, ratio 0.6
+    D2: 3 apertures, ratio 0.6
+  Large pads (over 4 mm²):
+    J2: 3 pads, up to 7.84 mm²
+    J3: 3 pads, up to 7.84 mm²
+    U1: 1 pad, up to 13.69 mm²
+    U5: 1 pad, up to 7.29 mm²
+
+Notes
+  - Apertures are the pads themselves (1:1), as the paste Gerbers draw them.
+  - Large pads are printed whole; for a thermal pad, a window-pane aperture (about 60 % coverage) leaves fewer voids. Ask the stencil maker if that matters.
+  - Apertures listed as poor release may print thin; a 0.10 mm foil, or a stepped stencil, helps.
+  - The board has no fiducials of its own: the assembler aligns on the panel's (JLCPCB adds them to its rails), or use Cuprio's panel, which carries three.

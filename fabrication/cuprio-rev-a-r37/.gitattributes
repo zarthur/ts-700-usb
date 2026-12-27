@@ -1,0 +1,7 @@
+# Preserve Cuprio export bytes, including CRLF CSV and fixed-width IPC-D-356A.
+Assembly/** -text
+Documentation/** -text
+Fabrication/** -text
+Assembly/*.csv whitespace=cr-at-eol
+Fabrication/*.ipc -diff
+Fabrication/*.dxf whitespace=cr-at-eol

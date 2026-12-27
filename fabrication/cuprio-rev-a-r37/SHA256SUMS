@@ -1,0 +1,17 @@
+26c20dfb66b47fb36e82c1e14d3aac53f3044bd126e117f8ea19dc4dee780b1c  Assembly/TS-700SP-USB-interface-Rev-A-r37-BOM.csv
+c4c3372b4cba2dd739a01dff7e1ba4e55758dd83d7ccfb1c2d291115abc853e9  Assembly/TS-700SP-USB-interface-Rev-A-r37-CPL.csv
+13873ce3c010a27129a879ed1afd7f49b8660c355665d71e08a218d26570ec9c  Assembly/TS-700SP-USB-interface-Rev-A-r37-assembly.pdf
+b1408ff481a7f1e6bf099953c2ba045d5ad83b2104875a02e7e554853aa30bff  Assembly/TS-700SP-USB-interface-Rev-A-r37-ibom.html
+cd22fbff4a6d9efb34fc19256bb310dc75ed7eeee23be9d8b11b8fbd78bc090a  Assembly/TS-700SP-USB-interface-Rev-A-r37-stencil.txt
+b67e4fc0b0f26a5f229a2240d9a69e1cf02c7e7952196afd4ccb447856dcffe4  Assembly/TS-700SP-USB-interface-Rev-A-r37-testpoints.csv
+b2eec5f91bcd08363a6025ad4ffa837e713d5fef04b132010c36797c903b3b23  Assembly/TS-700SP-USB-interface-Rev-A-r37-testpoints.txt
+2dea30e25824948143ce061bb83bfb42643c6988b983dd6ea09e71c3ffc92a60  Documentation/TS-700SP-USB-interface-Rev-A-r37-drc.txt
+0129258739068eb1ff9b61f503c6d127089e459b160127633f96e339115210b4  Documentation/TS-700SP-USB-interface-Rev-A-r37-layers.pdf
+e3f68fb3d5abe987d11040504cb098ca2b51fcc432e43c1aab8dc3981ae4c4a3  Documentation/TS-700SP-USB-interface-Rev-A-r37-statistics.txt
+4452eb69b8f3ab4b042a31f450d440ff19402003d0f6ee275409729a0c9162c7  Fabrication/TS-700SP-USB-interface-Rev-A-r37-fabrication.pdf
+cae6c535b2dcb2327593658267249703879c11ff32992c9370158edf14d6b2c4  Fabrication/TS-700SP-USB-interface-Rev-A-r37-gerbers.zip
+6400526d1a1d8e12d867d5246571e647bb509f7cf477bfc203b2d8be2354a2d8  Fabrication/TS-700SP-USB-interface-Rev-A-r37-ipc2581.xml
+b0a8741ba171d8837959889af670e39cb741f84fa4eccb613fcf641ecadb811a  Fabrication/TS-700SP-USB-interface-Rev-A-r37-netlist.ipc
+48685ec0ff5c03626c2990fd4995ff5ed2d0b4c76f08a38b7249f2772116eb1b  Fabrication/TS-700SP-USB-interface-Rev-A-r37-odb.tgz
+5feb3ec673acd36eea14703c99572ee291dc373d3bcb582e79f096d82fa89aa5  Fabrication/TS-700SP-USB-interface-Rev-A-r37-outline.dxf
+6c2b8bb9ddd85fd1d282f920a1ad6a699bf7d18e4e0dd318b3ff25c56f68c4f0  Fabrication/TS-700SP-USB-interface-Rev-A-r37-stackup.txt
