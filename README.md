@@ -4,6 +4,8 @@
 
 ![Cuprio Rev A PCB 3D rendering](docs/images/cuprio-rev-a-r37/pcb-3d.png)
 
+![Cuprio Rev A routed PCB](docs/images/cuprio-rev-a-r37/pcb-top.png)
+
 ![Cuprio Rev A PETG enclosure](docs/images/cuprio-rev-a-r37/enclosure.png)
 
 The latest design is a separate, owner-reviewed Cuprio prototype with integrated USB audio, USB serial/isolated PTT, transformer-isolated adjustable TX/RX, RF filtering, separate 3.5 mm audio connectors and RCA PTT. It is a 100 × 78 mm four-layer PCB with all 344 connections routed and a modeled screw-down enclosure.
@@ -22,6 +24,8 @@ The interface retains an external USB sound card, adds USB-C serial/PTT control,
 Start with [design requirements](DESIGN.md), the [implementation playbook](docs/implementation-plan.md), [task status](docs/status.md), and the original [plan](PLAN.md). [Research](docs/research-solutions.md) contains source-linked proposals, not fresh bench measurements.
 
 ## Toolchain
+
+See [repository automation](docs/repository-automation.md) for the PR governance and merge workflow.
 
 KiCad 10.0.6 was observed on September 12, 2026. Run `python3 scripts/check-toolchain.py` to locate KiCad and inspect required CLI capabilities. Set `KICAD_CLI` to an executable path if automatic discovery fails. The macOS fallback is `/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli`; this is discovery documentation, not a CAD library reference.
 
