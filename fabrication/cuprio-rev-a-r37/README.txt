@@ -1,3 +1,10 @@
+ARCHIVE NOTE (December 27, 2026): The statement below about the October 2026
+standard process is vendor-generated and dated. The current JLCPCB quote
+showed epoxy-filled and capped vias temporarily unavailable on four-layer
+PCBs; copper paste fill, impedance control and the other options substantially
+increase cost. No manufacturing order was placed; physical validation is
+not complete. See the design overview in the repository before any future order.
+
 Signed off by its owner in Cuprio. Check pin functions, ratings and the factory's rules before ordering.
 TS-700SP USB interface — Rev A r37: manufacturing files for JLCPCB
 Made with Cuprio on 2026-12-27.
