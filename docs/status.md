@@ -1,5 +1,11 @@
 # Implementation status
 
+## December 27, 2026 — separate integrated Cuprio prototype
+
+The owner reviewed and signed off on Cuprio Rev A revision 37. The [design archive](../design/cuprio-rev-a-r37/README.md) records the new integrated USB-audio architecture, connector decisions, PCB/enclosure renders, check results and the [manufacturing exports](../fabrication/cuprio-rev-a-r37/README.txt). This prototype is distinct from the initial external-sound-card KiCad scaffold. Physical validation remains unperformed, no order was placed, and fabrication is deferred on cost grounds. No old issue gates are automatically closed.
+
+## Historical implementation ledger
+
 Updated: 2026-09-13 after merged PRs #37, #39–#42. No physical measurements, frozen schematic, board or manufacturing release exists. Epic completion requires every applicable child criterion and review gate; provisional/documentary PRs do not close hardware-dependent issues.
 
 | Issue | Owner | Branch/PR | Dependencies | Evidence/status | Blocker |

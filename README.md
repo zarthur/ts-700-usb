@@ -1,6 +1,21 @@
 # TS-700SP USB interface — Rev A
 
-Work in progress: requirements and evidence baseline; no validated circuit or production release.
+## Integrated USB-audio prototype (December 2026)
+
+![Cuprio Rev A PCB 3D rendering](docs/images/cuprio-rev-a-r37/pcb-3d.png)
+
+![Cuprio Rev A PETG enclosure](docs/images/cuprio-rev-a-r37/enclosure.png)
+
+The latest design is a separate, owner-reviewed Cuprio prototype with integrated USB audio, USB serial/isolated PTT, transformer-isolated adjustable TX/RX, RF filtering, separate 3.5 mm audio connectors and RCA PTT. It is a 100 × 78 mm four-layer PCB with all 344 connections routed and a modeled screw-down enclosure.
+
+- [Design overview, board images and reference snapshot](design/cuprio-rev-a-r37/README.md)
+- [Signed-off r37 fabrication and assembly archive](fabrication/cuprio-rev-a-r37/README.txt)
+
+**Status:** Design review is complete; hardware validation has not been performed. No manufacturing order was placed. Fabrication is deferred because quotes exceeded the intended budget.
+
+## Original external-sound-card project (historical baseline)
+
+Work in progress: original requirements and evidence baseline; no validated circuit or production release.
 
 The interface retains an external USB sound card, adds USB-C serial/PTT control, and uses adjustable transformer-coupled TX/RX audio. Radio frequency and mode remain manual. TRRS radio cables must be connected and disconnected with the radio off.
 

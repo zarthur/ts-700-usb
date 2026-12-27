@@ -1,0 +1,42 @@
+TS-700SP USB interface — Rev A r37 - Board statistics
+Made with Cuprio on 2026-12-27. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Board
+  Size              100 x 78 mm (78 cm²), square corners
+  Layers            4 copper, 1.6 mm thick
+  Finish            HASL (lead-free); green solder mask, white silkscreen; vias tented
+  Via-in-pad        2 vias in pads, resin-filled and copper-capped flat (POFV)
+
+Parts
+  Placed            159 (159 on top, 0 on the bottom)
+  Mounting          136 surface mount, 22 through-hole, 1 both
+  Unique parts      54
+  Bare copper       0 (test pads, net ties: nothing mounted)
+
+Pads and holes
+  Pads              479: 434 surface on top, 0 surface on the bottom, 39 through-hole, 6 unplated
+  Mounting holes    4 (0 plated); slots 5
+  Drills            196 plated, 10 unplated, 10 tool sizes, smallest 0.3 mm
+  Vias              157: 133 x 0.55/0.3 mm, 24 x 0.65/0.3 mm (pad/drill)
+
+Copper
+  Track length      1551.64 mm in 1140 segments
+    Top             1084.11 mm
+    Inner 1         197.51 mm
+    Inner 2         54.05 mm
+    Bottom          215.97 mm
+  Track widths      0.15, 0.16, 0.18, 0.2, 0.25, 0.252, 0.253, 0.254, 0.255, 0.256, 0.257, 0.258, 0.259, 0.26, 0.262, 0.263, 0.264, 0.265, 0.266, 0.267, 0.268, 0.269, 0.27, 0.28, 0.3, 0.35 mm
+  Pours             GND on inner 1
+  Nets              97
+
+Smallest features used
+  Track             0.15 mm
+  Space             0.1 mm (the design rule the routing kept; the checks below say whether anything is closer)
+  Drill             0.3 mm
+  Via               0.55 mm pad
+  Annular ring      0.125 mm on vias, 0.2 mm on through-hole pads
+  Copper to edge    0.25 mm
+  Silkscreen        1 mm text, 0.153 mm lines
+
+Checks
+  0 errors, 1 warning open

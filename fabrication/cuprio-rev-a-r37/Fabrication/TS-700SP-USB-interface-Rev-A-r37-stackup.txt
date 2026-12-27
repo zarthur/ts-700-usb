@@ -1,0 +1,30 @@
+TS-700SP USB interface — Rev A r37 - Stack-up
+Made with Cuprio on 2026-12-27. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Layer               Material               Thickness (mm)  εr
+------------------  ---------------------  --------------  ---
+Top silkscreen      White epoxy ink                 0.010
+Top solder mask     Green LPI                       0.010
+Top copper          Copper, 1 oz finished           0.035
+Prepreg             FR-4 prepreg (7628)             0.210  4.4
+Inner 1 copper      Copper, 0.5 oz                  0.015
+Core                FR-4                            1.080  4.5
+Inner 2 copper      Copper, 0.5 oz                  0.015
+Prepreg             FR-4 prepreg (7628)             0.210  4.4
+Bottom copper       Copper, 1 oz finished           0.035
+Bottom solder mask  Green LPI                       0.010
+Bottom silkscreen   White epoxy ink                 0.010
+
+Finished thickness  1.60 mm (laminate and copper)
+Surface finish      HASL (lead-free)
+
+Impedance
+Pair               Kind  Target  Width    Gap      Layer   Reference                                                       Worked out
+-----------------  ----  ------  -------  -------  ------  --------------------------------------------------------------  ----------
+AUD_DP / AUD_DM    USB   90 Ω    0.18 mm  0.15 mm  Top     grounded coplanar, the ground pour 0.3 mm either side; Inner 1  104 Ω
+UART_DP / UART_DM  USB   90 Ω    0.18 mm  0.15 mm  Bottom  grounded coplanar, the ground pour 0.3 mm either side; Inner 2  104 Ω
+USB_DP / USB_DM    USB   90 Ω    0.18 mm  0.15 mm  Top     grounded coplanar, the ground pour 0.3 mm either side; Inner 1  104 Ω
+
+Notes
+  - Construction is the fab's standard for this layer count; their stack-up for the order has the exact prepreg and core thicknesses.
+  - Controlled impedance: order it (JLCPCB: "Impedance control" with their stack-up) so the fab tunes the widths; the values here are worked out from the standard stack-up, within about 10 %.

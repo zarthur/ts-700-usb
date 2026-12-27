@@ -1,0 +1,14 @@
+TS-700SP USB interface — Rev A r37 - Design rule check
+Made with Cuprio on 2026-12-27. Positions in mm from the board's bottom-left corner, y up, as in the Gerbers.
+
+Run on the routed copper in this package. 0 errors, 1 warning.
+
+Rules
+  Clearance         0.12 mm (default), 0.12 mm for Power, 0.12 mm for Supply, 0.1 mm for Connect USB_DP, 0.1 mm for Connect UART_DP, 0.1 mm for Connect AUD_DP_H, 0.1 mm for Connect AUD_DP, 0.12 mm for Connect VBUS_IN, 0.12 mm for Connect VBUS_5V, 0.12 mm for Connect AUDIO_PORT_5V, 0.12 mm for Connect AUDIO_5V, 0.12 mm for Connect UART_5V, 0.12 mm for Connect HUB_3V3, 0.12 mm for Connect UART_3V3, 0.12 mm for Connect HUB_XI, 0.12 mm for Connect HUB_XO, 0.12 mm for Connect AUD_XI, 0.12 mm for Connect AUD_XO
+  Trace width       0.16 mm (default), 0.4 mm for Power, 0.5 mm for Supply, 0.18 mm for Connect USB_DP, 0.18 mm for Connect UART_DP, 0.18 mm for Connect AUD_DP_H, 0.18 mm for Connect AUD_DP, 0.35 mm for Connect VBUS_IN, 0.35 mm for Connect VBUS_5V, 0.35 mm for Connect AUDIO_PORT_5V, 0.35 mm for Connect AUDIO_5V, 0.35 mm for Connect UART_5V, 0.35 mm for Connect HUB_3V3, 0.35 mm for Connect UART_3V3, 0.16 mm for Connect HUB_XI, 0.16 mm for Connect HUB_XO, 0.16 mm for Connect AUD_XI, 0.16 mm for Connect AUD_XO
+  Via               0.55 mm pad, 0.3 mm drill
+  Copper to edge    0.25 mm
+  Fab limits        0.127 mm trace, 0.1 mm space, 0.45 mm via with 0.2 mm drill
+
+Connect (1)
+  warning    USB_DP/USB_DM: one side is 0.52 mm longer (0.15 mm allowed); match them.
